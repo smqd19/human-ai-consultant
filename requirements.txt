@@ -1,0 +1,6 @@
+fastapi
+python-dotenv
+openai
+fastapi-clerk-auth
+pydantic
+psycopg2-binary
